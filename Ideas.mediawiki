@@ -1,5 +1,5 @@
 * The initial frame-frame distance
-  <math>d(A, B)=\sum_{i,j}(A_{ij} - B_{ij})^2</math>
+ d(A, B)=\sum_{i,j}(A_{ij} - B_{ij})^2
 
 * Point clustering
 * 'flood-fill' clustering method
